@@ -1,0 +1,26 @@
+# зависимости и сборка
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# артефакты Hardhat
+*/artifacts/
+*/cache/
+*/types/
+*/ignition/deployments/
+
+# секреты
+.env
+.env.*
+!.env.example
+*/.sepolia-private-key
+*.pem
+
+# служебное
+*.log
+.DS_Store
+Thumbs.db
